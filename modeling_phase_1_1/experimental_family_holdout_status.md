@@ -1,0 +1,1 @@
+Experimental-family groups were reconstructed heuristically from V2.1 modeling columns. Because reference/stress cells overlap article comparison families, these results are sensitivity analyses, not definitive domain-shift validation.

@@ -1,0 +1,4 @@
+﻿cell,true_missing_count,missing_measurements
+Cell_06,18,04-EIS_H2Air_RH100;05-EIS_H2N2_RH100;07-EIS_H2Air_RH70;09-EIS_H2Air_RH40
+Cell_37,3,08-IV-curve_RH40;09-EIS_H2Air_RH40;11-LSV
+Cell_39,1,10-CV

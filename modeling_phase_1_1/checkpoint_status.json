@@ -1,0 +1,18 @@
+{
+  "data_preparation_complete": true,
+  "loeo_variant_A_complete": true,
+  "loeo_variant_B_complete": true,
+  "gpr_uncertainty_complete": true,
+  "stress_holdout_complete": true,
+  "supplier_holdout_complete": true,
+  "experimental_family_holdout_complete": true,
+  "paired_statistics_complete": true,
+  "permutation_count_by_model": {
+    "A_M1_stress_pls": 100,
+    "A_M3_early_ridge": 100,
+    "B_M1_stress_pls": 100,
+    "B_M3_early_ridge": 100
+  },
+  "figures_complete": true,
+  "report_complete": true
+}
